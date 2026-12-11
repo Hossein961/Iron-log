@@ -10,8 +10,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Iron Log">
-<title>Iron Log</title>
+<meta name="apple-mobile-web-app-title" content="THE BAT">
+<title>THE BAT</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Readex+Pro:wght@500;700&display=swap">
@@ -206,7 +206,7 @@ body.timer-on .toast { bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
 <header class="top">
   <div class="wrap">
     <div class="brand">
-      <h1 id="app-name">The Bat</h1>
+      <h1 id="app-name">THE BAT</h1>
       <div class="row">
         <span class="sync" id="sync"></span>
         <select id="lang-sel" aria-label="Language / اللغة / Язык" hidden>
@@ -242,7 +242,7 @@ const LOCALE = { ar: 'ar-u-nu-latn', en: 'en-GB', ru: 'ru-RU' };
 const ruPlural = (n, one, few, many) => { const a = n % 10, b = n % 100; return a === 1 && b !== 11 ? one : a >= 2 && a <= 4 && (b < 12 || b > 14) ? few : many; };
 const STR = {
   ar: {
-    appName: 'The Bat', syncDevice: 'محفوظ على هذا الجهاز', backup: 'نسخة احتياطية', backupHint: 'بياناتك محفوظة على هذا الهاتف فقط. صدّر نسخة احتياطية من وقت لآخر واحفظها في مكان آمن، واستوردها إذا غيّرت الهاتف.', exportBtn: 'تصدير', importBtn: 'استيراد', exported: 'تم تصدير النسخة الاحتياطية', imported: n => 'تم استيراد ' + n + ' عنصر', importFail: 'الملف ليس نسخة احتياطية صالحة', loading: 'جارٍ تحميل سجلك…',
+    appName: 'THE BAT', target: 'الهدف (عدات)', targetPh: 'مثل 8–12', syncDevice: 'محفوظ على هذا الجهاز', backup: 'نسخة احتياطية', backupHint: 'بياناتك محفوظة على هذا الهاتف فقط. صدّر نسخة احتياطية من وقت لآخر واحفظها في مكان آمن، واستوردها إذا غيّرت الهاتف.', exportBtn: 'تصدير', importBtn: 'استيراد', exported: 'تم تصدير النسخة الاحتياطية', imported: n => 'تم استيراد ' + n + ' عنصر', importFail: 'الملف ليس نسخة احتياطية صالحة', loading: 'جارٍ تحميل سجلك…',
     tabLog: 'التمرين', tabHistory: 'السجل', tabProgress: 'التقدّم',
     syncLocal: 'يُحفظ السجل في هذا المتصفح فقط', syncSignin: 'سجّل الدخول ليُحفظ سجلك في حسابك؛ الآن يُحفظ في هذا المتصفح فقط',
     syncOk: 'محفوظ في حسابك', syncStale: 'قد لا يكون السجل محدّثاً، لم نصل إلى الخادم بعد', syncFail: 'تعذّر الوصول إلى سجلك حتى الآن',
@@ -288,7 +288,7 @@ const STR = {
     rt_push: 'دفع: صدر وأكتاف وترايسبس', rt_pull: 'سحب: ظهر وبايسبس', rt_legs: 'أرجل وبطن', q: ['«', '»']
   },
   en: {
-    appName: 'Iron Log', syncDevice: 'Saved on this device', backup: 'Backup', backupHint: 'Your data lives only on this phone. Export a backup now and then and keep it somewhere safe; import it if you change phones.', exportBtn: 'Export', importBtn: 'Import', exported: 'Backup exported', imported: n => 'Imported ' + n + ' items', importFail: 'That file is not a valid backup', loading: 'Loading your log…',
+    appName: 'THE BAT', target: 'Target reps', targetPh: 'e.g. 8–12', syncDevice: 'Saved on this device', backup: 'Backup', backupHint: 'Your data lives only on this phone. Export a backup now and then and keep it somewhere safe; import it if you change phones.', exportBtn: 'Export', importBtn: 'Import', exported: 'Backup exported', imported: n => 'Imported ' + n + ' items', importFail: 'That file is not a valid backup', loading: 'Loading your log…',
     tabLog: 'Workout', tabHistory: 'History', tabProgress: 'Progress',
     syncLocal: 'Saved in this browser only', syncSignin: 'Sign in to save to your account; for now it is saved in this browser only',
     syncOk: 'Saved to your account', syncStale: 'Your log may be out of date; the server has not answered yet', syncFail: "Can't reach your log yet",
@@ -334,7 +334,7 @@ const STR = {
     rt_push: 'Push: chest, shoulders, triceps', rt_pull: 'Pull: back and biceps', rt_legs: 'Legs and abs', q: ['“', '”']
   },
   ru: {
-    appName: 'Железный журнал', syncDevice: 'Сохранено на этом устройстве', backup: 'Резервная копия', backupHint: 'Данные хранятся только на этом телефоне. Время от времени экспортируйте копию и храните её в надёжном месте; импортируйте её при смене телефона.', exportBtn: 'Экспорт', importBtn: 'Импорт', exported: 'Копия экспортирована', imported: n => 'Импортировано записей: ' + n, importFail: 'Файл не является резервной копией', loading: 'Загрузка журнала…',
+    appName: 'THE BAT', target: 'Цель (повт.)', targetPh: 'напр. 8–12', syncDevice: 'Сохранено на этом устройстве', backup: 'Резервная копия', backupHint: 'Данные хранятся только на этом телефоне. Время от времени экспортируйте копию и храните её в надёжном месте; импортируйте её при смене телефона.', exportBtn: 'Экспорт', importBtn: 'Импорт', exported: 'Копия экспортирована', imported: n => 'Импортировано записей: ' + n, importFail: 'Файл не является резервной копией', loading: 'Загрузка журнала…',
     tabLog: 'Тренировка', tabHistory: 'История', tabProgress: 'Прогресс',
     syncLocal: 'Сохраняется только в этом браузере', syncSignin: 'Войдите, чтобы сохранять в аккаунт; сейчас данные хранятся только в этом браузере',
     syncOk: 'Сохранено в аккаунте', syncStale: 'Журнал может быть неактуален: сервер пока не ответил', syncFail: 'Пока не удаётся загрузить журнал',
@@ -416,13 +416,11 @@ const LIB = [
 ['رست كيرل للسواعد','Wrist Curl','Сгибание кисти','arms',0],
 ['ريفرس رست كيرل','Reverse Wrist Curl','Обратное сгибание кисти','arms',0],
 ['جهاز الفخذ الداخلي','Hip Adduction','Приведение бедра','legs',0],
-['جهاز الفخذ الخارجي','Hip Abduction','Отведение бедра','legs',0]
-];
-];
+['جهاز الفخذ الخارجي','Hip Abduction','Отведение бедра','legs',0]];
 const LIBMAP = new Map(LIB.map(x => [x[0], { names: { ar: x[0], en: x[1], ru: x[2] }, group: x[3], bar: !!x[4] }]));
 const ALIAS = new Map();
 for (const x of LIB) for (const n of x.slice(0, 3)) ALIAS.set(n.toLowerCase(), x[0]);
-const SUGGESTED = const S = (name, n) => ({ name, sets: Array.from({ length: n }, () => ({ w: '', r: '', t: 'n' })) });
+const S = (name, n, target) => ({ name, target: target || '', sets: Array.from({ length: n }, () => ({ w: '', r: '', t: 'n' })) });
 const SUGGESTED = [
   { id: 'pushA', name: 'Push A', exercises: [
     S('بنش برس',3,'8–12'), S('ضغط أكتاف بالبار',3,'8–12'), S('بنش مائل بالدمبل',2,'8–12'),
@@ -591,7 +589,7 @@ function makeExercise(name, sets) {
   const info = LIBMAP.get(name);
   const last = lastTimeFor(name);
   return {
-    name, bar: info ? info.bar : false, rest: REST,
+    name, bar: info ? info.bar : false, rest: REST,target: '',
     sets: sets || (last ? last.sets.map(s => ({ w: s.w, r: s.r, t: s.t || 'n' })) : [{ w: '', r: '', t: 'n' }])
   };
 }
@@ -609,7 +607,7 @@ function startFromRoutine(rt) {
   draft = newDraft();
   draft.title = rtName(rt); draft.startedAt = Date.now();
   draft.exercises = rt.exercises.map(x => typeof x === 'string' ? makeExercise(x)
-    : Object.assign(makeExercise(x.name), { bar: !!x.bar, rest: x.rest || REST }, lastTimeFor(x.name) || !x.sets || !x.sets.length ? {} : { sets: x.sets.map(s => ({ w: s.w, r: s.r, t: s.t || 'n' })) }));
+    : Object.assign(makeExercise(x.name), { bar: !!x.bar, rest: x.rest || REST, target: x.target || '' }, lastTimeFor(x.name) || !x.sets || !x.sets.length ? {} : { sets: x.sets.map(s => ({ w: s.w, r: s.r, t: s.t || 'n' })) }));
   saveDraft(); render(); toast(t('startedRoutine', draft.title));
 }
 
@@ -671,10 +669,13 @@ function exerciseCard(ex, i) {
   const restSel = h('select', { id: `rest-${i}`, 'aria-label': t('restAria'), onchange: e => { ex.rest = +e.target.value; saveDraft(); } },
     [60, 90, 120, 150, 180, 240].map(v => { const o = h('option', { value: v, text: v < 120 ? v + ' ' + t('sec') : (v / 60) + ' ' + t('min') }); if (v === (ex.rest || REST)) o.selected = true; return o; }));
   return h('div', { class: 'card' },
-    h('div', { class: 'ex-head' },
+        h('div', { class: 'ex-head' },
       h('span', { class: 'ex-name grow', text: exName(ex.name) }),
       h('span', { class: 'tag', text: t('g_' + groupOf(ex.name)) }),
       h('button', { class: 'btn ghost', text: t('del'), title: t('delEx'), onclick: () => { draft.exercises.splice(i, 1); saveDraft(); render(); } })),
+    h('label', { class: 'field' }, t('target'),
+      h('input', { value: ex.target || '', placeholder: t('targetPh'), 'aria-label': t('target'),
+        oninput: e => { ex.target = e.target.value; saveDraft(); } })),
     grid,
     h('div', { class: 'row spread' },
       h('div', { class: 'row' },
@@ -750,7 +751,7 @@ function elapsedText() {
 setInterval(() => { const el = document.getElementById('elapsed'); if (el && draft.startedAt) el.textContent = elapsedText(); }, 1000);
 
 function cleanExercises(exs) {
-  return exs.map(e => ({ name: e.name.trim(), bar: !!e.bar, rest: e.rest || REST,
+  return exs.map(e => ({ name: e.name.trim(), bar: !!e.bar, rest: e.rest || REST,target: (e.target || '').trim(),
     sets: e.sets.filter(s => num(s.r) > 0).map(s => ({ w: num(s.w), r: Math.round(num(s.r)), t: s.t || 'n' })) }))
     .filter(e => e.name && e.sets.length);
 }
@@ -776,7 +777,7 @@ async function saveRoutine(name) {
   if (!name) { toast(t('needRtName'), true); return; }
   if (!store) { toast(t('notReady'), true); return; }
   const exercises = cleanExercises(draft.exercises);
-  const list = exercises.length ? exercises : draft.exercises.filter(e => e.name.trim()).map(e => ({ name: e.name, bar: !!e.bar, rest: e.rest || REST, sets: [] }));
+  const list = exercises.length ? exercises : draft.exercises.filter(e => e.name.trim()).map(e => ({ name: e.name, bar: !!e.bar, rest: e.rest || REST, target: (e.target || '').trim(), sets: [] }));
   if (!list.length) { toast(t('needEx'), true); return; }
   try {
     await store.save('routines', { id: uid('r'), name, exercises: list, updatedAt: Date.now() });
@@ -895,7 +896,7 @@ function renderHistory() {
       h('div', { class: 'row' },
         h('button', { class: 'btn sm', text: t('repeat'), onclick: () => {
           draft = newDraft(); draft.title = s.title || ''; draft.startedAt = Date.now();
-          draft.exercises = s.exercises.map(e => ({ name: e.name, bar: !!e.bar, rest: e.rest || REST, sets: e.sets.map(x => ({ w: x.w, r: x.r, t: x.t || 'n' })) }));
+          draft.exercises = s.exercises.map(e => ({ name: e.name, bar: !!e.bar, rest: e.rest || REST, target: e.target || '', sets: e.sets.map(x => ({ w: x.w, r: x.r, t: x.t || 'n' })) }));
           saveDraft(); tab = 'log'; render(); window.scrollTo(0, 0);
         } }),
         h('button', { class: 'btn sm', text: t('edit'), onclick: () => {
@@ -1013,7 +1014,7 @@ function backupCard() {
   const exp = () => {
     const blob = new Blob([JSON.stringify(backupPayload(), null, 1)], { type: 'application/json' });
     const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob); a.download = 'iron-log-backup-' + today() + '.json';
+    a.href = URL.createObjectURL(blob); a.download = 'THE-BAT-backup-' + today() + '.json';
     document.body.append(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 2000);
     toast(t('exported'));
