@@ -242,7 +242,7 @@ const LOCALE = { ar: 'ar-u-nu-latn', en: 'en-GB', ru: 'ru-RU' };
 const ruPlural = (n, one, few, many) => { const a = n % 10, b = n % 100; return a === 1 && b !== 11 ? one : a >= 2 && a <= 4 && (b < 12 || b > 14) ? few : many; };
 const STR = {
   ar: {
-    appName: 'THE BAT', target: 'الهدف (عدات)', targetPh: 'مثل 8–12', syncDevice: 'محفوظ على هذا الجهاز', backup: 'نسخة احتياطية', backupHint: 'بياناتك محفوظة على هذا الهاتف فقط. صدّر نسخة احتياطية من وقت لآخر واحفظها في مكان آمن، واستوردها إذا غيّرت الهاتف.', exportBtn: 'تصدير', importBtn: 'استيراد', exported: 'تم تصدير النسخة الاحتياطية', imported: n => 'تم استيراد ' + n + ' عنصر', importFail: 'الملف ليس نسخة احتياطية صالحة', loading: 'جارٍ تحميل سجلك…',
+    appName: 'THE BAT',ckTitle: 'قياسات الجسم والصور', ckHint: 'سجّل قياساتك (بالسنتيمتر) وصورك كل أسبوعين لتقارن النمو.', ckDue: d => d > 0 ? 'موعد القياس القادم بعد ' + d + ' يوم' : 'حان موعد قياس جديد', ckFirst: 'ابدأ بأول قياس لك', ckWeight: 'الوزن (كغ)', ckAddPhoto: '+ أضف صورة', ckSave: 'احفظ القياس', ckSaved: 'حُفظ القياس', ckFail: e => 'لم يُحفظ القياس: ' + e, ckEmpty: 'اكتب قياساً أو أضف صورة أولاً', ckCompare: 'مقارنة آخر قياسين', ckMuscle: 'العضلة', ckDiff: 'الفرق', ckNeed2: 'تظهر المقارنة بعد قياسين.', ckHistory: 'سجل القياسات', ckPhotoFail: 'تعذّرت معالجة الصورة', ckCm: 'سم', ckDeleted: 'حُذف القياس', m_neck: 'الرقبة', m_shoulders: 'الأكتاف', m_chest: 'الصدر', m_waist: 'الخصر', m_hips: 'الورك', m_armR: 'الذراع اليمنى', m_armL: 'الذراع اليسرى', m_forearm: 'الساعد', m_thigh: 'الفخذ', m_calf: 'السمانة', target: 'الهدف (عدات)', targetPh: 'مثل 8–12', syncDevice: 'محفوظ على هذا الجهاز', backup: 'نسخة احتياطية', backupHint: 'بياناتك محفوظة على هذا الهاتف فقط. صدّر نسخة احتياطية من وقت لآخر واحفظها في مكان آمن، واستوردها إذا غيّرت الهاتف.', exportBtn: 'تصدير', importBtn: 'استيراد', exported: 'تم تصدير النسخة الاحتياطية', imported: n => 'تم استيراد ' + n + ' عنصر', importFail: 'الملف ليس نسخة احتياطية صالحة', loading: 'جارٍ تحميل سجلك…',
     tabLog: 'التمرين', tabHistory: 'السجل', tabProgress: 'التقدّم',
     syncLocal: 'يُحفظ السجل في هذا المتصفح فقط', syncSignin: 'سجّل الدخول ليُحفظ سجلك في حسابك؛ الآن يُحفظ في هذا المتصفح فقط',
     syncOk: 'محفوظ في حسابك', syncStale: 'قد لا يكون السجل محدّثاً، لم نصل إلى الخادم بعد', syncFail: 'تعذّر الوصول إلى سجلك حتى الآن',
@@ -288,7 +288,8 @@ const STR = {
     rt_push: 'دفع: صدر وأكتاف وترايسبس', rt_pull: 'سحب: ظهر وبايسبس', rt_legs: 'أرجل وبطن', q: ['«', '»']
   },
   en: {
-    appName: 'THE BAT', target: 'Target reps', targetPh: 'e.g. 8–12', syncDevice: 'Saved on this device', backup: 'Backup', backupHint: 'Your data lives only on this phone. Export a backup now and then and keep it somewhere safe; import it if you change phones.', exportBtn: 'Export', importBtn: 'Import', exported: 'Backup exported', imported: n => 'Imported ' + n + ' items', importFail: 'That file is not a valid backup', loading: 'Loading your log…',
+    appName: 'THE BAT',// 2) الإنجليزي
+ ckTitle: 'Body measurements and photos', ckHint: 'Log your measurements (cm) and photos every two weeks to compare growth.', ckDue: d => d > 0 ? 'Next check-in in ' + d + (d === 1 ? ' day' : ' days') : 'Time for a new check-in', ckFirst: 'Start with your first check-in', ckWeight: 'Weight (kg)', ckAddPhoto: '+ Add photo', ckSave: 'Save check-in', ckSaved: 'Check-in saved', ckFail: e => 'Check-in not saved: ' + e, ckEmpty: 'Enter a measurement or add a photo first', ckCompare: 'Last two check-ins', ckMuscle: 'Muscle', ckDiff: 'Change', ckNeed2: 'The comparison appears after two check-ins.', ckHistory: 'Check-in history', ckPhotoFail: 'Could not process the photo', ckCm: 'cm', ckDeleted: 'Check-in deleted', m_neck: 'Neck', m_shoulders: 'Shoulders', m_chest: 'Chest', m_waist: 'Waist', m_hips: 'Hips', m_armR: 'Right arm', m_armL: 'Left arm', m_forearm: 'Forearm', m_thigh: 'Thigh', m_calf: 'Calf', target: 'Target reps', targetPh: 'e.g. 8–12', syncDevice: 'Saved on this device', backup: 'Backup', backupHint: 'Your data lives only on this phone. Export a backup now and then and keep it somewhere safe; import it if you change phones.', exportBtn: 'Export', importBtn: 'Import', exported: 'Backup exported', imported: n => 'Imported ' + n + ' items', importFail: 'That file is not a valid backup', loading: 'Loading your log…',
     tabLog: 'Workout', tabHistory: 'History', tabProgress: 'Progress',
     syncLocal: 'Saved in this browser only', syncSignin: 'Sign in to save to your account; for now it is saved in this browser only',
     syncOk: 'Saved to your account', syncStale: 'Your log may be out of date; the server has not answered yet', syncFail: "Can't reach your log yet",
@@ -334,7 +335,8 @@ const STR = {
     rt_push: 'Push: chest, shoulders, triceps', rt_pull: 'Pull: back and biceps', rt_legs: 'Legs and abs', q: ['“', '”']
   },
   ru: {
-    appName: 'THE BAT', target: 'Цель (повт.)', targetPh: 'напр. 8–12', syncDevice: 'Сохранено на этом устройстве', backup: 'Резервная копия', backupHint: 'Данные хранятся только на этом телефоне. Время от времени экспортируйте копию и храните её в надёжном месте; импортируйте её при смене телефона.', exportBtn: 'Экспорт', importBtn: 'Импорт', exported: 'Копия экспортирована', imported: n => 'Импортировано записей: ' + n, importFail: 'Файл не является резервной копией', loading: 'Загрузка журнала…',
+    appName: 'THE BAT',// 3) الروسي
+ ckTitle: 'Замеры тела и фото', ckHint: 'Записывайте замеры (в см) и фото раз в две недели, чтобы сравнивать рост.', ckDue: d => d > 0 ? 'Следующий замер через ' + d + ' ' + ruPlural(d, 'день', 'дня', 'дней') : 'Пора делать новый замер', ckFirst: 'Сделайте первый замер', ckWeight: 'Вес (кг)', ckAddPhoto: '+ Добавить фото', ckSave: 'Сохранить замер', ckSaved: 'Замер сохранён', ckFail: e => 'Замер не сохранён: ' + e, ckEmpty: 'Введите замер или добавьте фото', ckCompare: 'Два последних замера', ckMuscle: 'Мышца', ckDiff: 'Разница', ckNeed2: 'Сравнение появится после двух замеров.', ckHistory: 'История замеров', ckPhotoFail: 'Не удалось обработать фото', ckCm: 'см', ckDeleted: 'Замер удалён', m_neck: 'Шея', m_shoulders: 'Плечи', m_chest: 'Грудь', m_waist: 'Талия', m_hips: 'Бёдра', m_armR: 'Правая рука', m_armL: 'Левая рука', m_forearm: 'Предплечье', m_thigh: 'Бедро', m_calf: 'Икра', target: 'Цель (повт.)', targetPh: 'напр. 8–12', syncDevice: 'Сохранено на этом устройстве', backup: 'Резервная копия', backupHint: 'Данные хранятся только на этом телефоне. Время от времени экспортируйте копию и храните её в надёжном месте; импортируйте её при смене телефона.', exportBtn: 'Экспорт', importBtn: 'Импорт', exported: 'Копия экспортирована', imported: n => 'Импортировано записей: ' + n, importFail: 'Файл не является резервной копией', loading: 'Загрузка журнала…',
     tabLog: 'Тренировка', tabHistory: 'История', tabProgress: 'Прогресс',
     syncLocal: 'Сохраняется только в этом браузере', syncSignin: 'Войдите, чтобы сохранять в аккаунт; сейчас данные хранятся только в этом браузере',
     syncOk: 'Сохранено в аккаунте', syncStale: 'Журнал может быть неактуален: сервер пока не ответил', syncFail: 'Пока не удаётся загрузить журнал',
@@ -442,21 +444,23 @@ const SUGGESTED = [
 ];
 const TYPE_ORDER = ['n', 'w', 'f', 'd'];
 const LS_DRAFT = 'iron-draft';
-const LS = { sessions: 'iron-sessions', routines: 'iron-routines', body: 'iron-body', settings: 'iron-settings' };
+const LS = { sessions: 'iron-sessions', routines: 'iron-routines', body: 'iron-body', settings: 'iron-settings', checkins: 'iron-checkins };
 
 /* ---------- State ---------- */
-const data = { sessions: [], routines: [], body: [], settings: [] };
-const loaded = { sessions: false, routines: false, body: false, settings: false };
+const data = { sessions: [checkins:[]], routines: [checkins:[]], body: [checkins:[]], settings: [checkins:[]] };
+const loaded = { sessions: false, routines: false, body: false, settings: false, checkins: false };
 let store = null, tab = 'log', storeLocal = false, waitedLang = false;
 let draft = normDraft(lsGet(LS_DRAFT)) || newDraft();
 let armed = null, progressEx = null, metric = 'top', pickerOpen = false, pickerGroup = 'all', pickerQ = '';
 let calMonth = null, savingRoutine = false, toastTimer = null, syncState = null;
 let dateFmt, shortFmt, monthFmt;
+  const MUSCLES = ['neck','shoulders','chest','waist','hips','armR','armL','forearm','thigh','calf'];
+let ckDraft = { date: today(), w: '', m: {}, photos: [] };
 const app = document.getElementById('app');
 
 /* ---------- Helpers ---------- */
 function lsGet(k) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : null; } catch { return null; } }
-function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
+function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } }
 function lsDel(k) { try { localStorage.removeItem(k); } catch {} }
 function pad(n) { return String(n).padStart(2, '0'); }
 function iso(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
@@ -948,7 +952,7 @@ function bodyCard() {
 }
 function renderProgress() {
   if (!loaded.sessions) { put(h('div', { class: 'empty', text: t('loading') })); return; }
-  put(muscleWeekCard());
+    put(checkinCard(), muscleWeekCard());
   const names = allNames();
   put(h('h2', { text: t('progHead') }));
   if (!names.length) put(h('div', { class: 'empty' }, h('strong', { text: t('noData') }), t('noDataHint')));
@@ -1114,6 +1118,113 @@ function renderOnboard() {
       h('button', { class: 'btn', lang: 'en', text: 'English', onclick: () => chooseLang('en', true) }),
       h('button', { class: 'btn', lang: 'ru', text: 'Русский', onclick: () => chooseLang('ru', true) }))));
 }
+  function checkins() { return data.checkins.slice().sort((a, b) => a.date.localeCompare(b.date)); }
+
+function openPhoto(src) {
+  const o = h('div', { style: 'position:fixed;inset:0;z-index:30;background:#000d;display:flex;align-items:center;justify-content:center;padding:12px', onclick: () => o.remove() },
+    h('img', { src, style: 'max-width:100%;max-height:100%;border-radius:8px' }));
+  document.body.append(o);
+}
+
+function readPhoto(file) {
+  return new Promise((resolve, reject) => {
+    const img = new Image(), url = URL.createObjectURL(file);
+    img.onload = () => {
+      const k = Math.min(1, 720 / Math.max(img.width, img.height));
+      const c = document.createElement('canvas');
+      c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+      URL.revokeObjectURL(url);
+      resolve(c.toDataURL('image/jpeg', 0.6));
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('img')); };
+    img.src = url;
+  });
+}
+
+async function saveCheckin() {
+  const m = {};
+  for (const k of MUSCLES) { const v = num(ckDraft.m[k]); if (v > 0) m[k] = v; }
+  const w = num(ckDraft.w);
+  if (!Object.keys(m).length && !(w > 0) && !ckDraft.photos.length) { toast(t('ckEmpty'), true); return; }
+  if (!store) { toast(t('notReady'), true); return; }
+  const date = ckDraft.date || today();
+  try {
+    await store.save('checkins', { id: 'c' + date, date, w: w > 0 ? w : 0, m, photos: ckDraft.photos, updatedAt: Date.now() });
+    if (w > 20 && w < 400) await store.save('body', { id: date, date, w, updatedAt: Date.now() });
+    ckDraft = { date: today(), w: '', m: {}, photos: [] };
+    toast(t('ckSaved')); render();
+  } catch (e) { toast(t('ckFail', errText(e)), true); }
+}
+
+function checkinCard() {
+  const list = checkins();
+  const last = list[list.length - 1], prev = list[list.length - 2];
+  const due = last ? 14 - Math.floor((Date.now() - parseDate(last.date)) / 864e5) : null;
+  const photoIn = h('input', { type: 'file', accept: 'image/*', multiple: true, hidden: true, onchange: async e => {
+    const files = [...e.target.files]; e.target.value = '';
+    for (const f of files) { try { ckDraft.photos.push(await readPhoto(f)); } catch { toast(t('ckPhotoFail'), true); } }
+    render();
+  } });
+  const fields = MUSCLES.map(k => h('label', { class: 'field' }, t('m_' + k),
+    h('input', { type: 'number', inputmode: 'decimal', step: '0.1', min: '0', value: ckDraft.m[k] || '', placeholder: t('ckCm'),
+      oninput: e => { ckDraft.m[k] = e.target.value; } })));
+  const thumbs = ckDraft.photos.map((p, i) => h('div', { style: 'position:relative' },
+    h('img', { src: p, style: 'width:72px;height:96px;object-fit:cover;border-radius:8px', onclick: () => openPhoto(p) }),
+    h('button', { class: 'btn ghost', style: 'position:absolute;top:0;inset-inline-end:0;padding:0 6px', text: '✕', onclick: () => { ckDraft.photos.splice(i, 1); render(); } })));
+  const form = [
+    h('div', { class: 'row spread' }, h('h3', { text: t('ckTitle') }),
+      h('span', { class: 'muted', text: due == null ? t('ckFirst') : t('ckDue', due) })),
+    h('div', { class: 'muted', text: t('ckHint') }),
+    h('div', { class: 'row' },
+      h('label', { class: 'field' }, t('date'), h('input', { type: 'date', value: ckDraft.date, onchange: e => { ckDraft.date = e.target.value; } })),
+      h('label', { class: 'field' }, t('ckWeight'), h('input', { type: 'number', inputmode: 'decimal', step: '0.1', min: '0', value: ckDraft.w, style: 'width:7rem', oninput: e => { ckDraft.w = e.target.value; } }))),
+    h('div', { style: 'display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px' }, fields),
+    h('div', { class: 'row' }, thumbs, h('button', { class: 'btn', text: t('ckAddPhoto'), onclick: () => photoIn.click() }), photoIn),
+    h('button', { class: 'btn primary wide', text: t('ckSave'), onclick: saveCheckin })
+  ];
+  const cards = [h('div', { class: 'card' }, form)];
+  if (!list.length) return cards;
+
+  const cmp = [h('h3', { text: t('ckCompare') })];
+  if (!prev) cmp.push(h('div', { class: 'muted', text: t('ckNeed2') }));
+  else {
+    const rows = [];
+    const add = (label, a, b) => {
+      if (!(a > 0) && !(b > 0)) return;
+      const d = a > 0 && b > 0 ? b - a : null;
+      rows.push(h('tr', {}, h('td', { text: label }), h('td', { text: a > 0 ? fmt(a) : '—' }), h('td', { text: b > 0 ? fmt(b) : '—' }),
+        h('td', { text: d == null ? '—' : (d > 0 ? '+' : '') + fmt(d) })));
+    };
+    add(t('ckWeight'), prev.w, last.w);
+    for (const k of MUSCLES) add(t('m_' + k), (prev.m || {})[k], (last.m || {})[k]);
+    cmp.push(h('table', { class: 'rm' },
+      h('thead', {}, h('tr', {}, h('th', { text: t('ckMuscle') }), h('th', { text: shortFmt.format(parseDate(prev.date)) }), h('th', { text: shortFmt.format(parseDate(last.date)) }), h('th', { text: t('ckDiff') }))),
+      h('tbody', {}, rows)));
+    if ((prev.photos || []).length && (last.photos || []).length)
+      cmp.push(h('div', { class: 'row', style: 'flex-wrap:nowrap' }, [prev.photos[0], last.photos[0]].map(p =>
+        h('img', { src: p, style: 'width:50%;min-width:0;border-radius:8px', onclick: () => openPhoto(p) }))));
+  }
+  cards.push(h('div', { class: 'card' }, cmp));
+
+  cards.push(h('div', { class: 'card' }, h('h3', { text: t('ckHistory') }),
+    list.slice().reverse().map(c => {
+      const del = armed === 'ck:' + c.id;
+      const txt = [c.w > 0 ? fmt(c.w) + ' ' + t('kg') : ''].concat(MUSCLES.filter(k => c.m && c.m[k] > 0).map(k => t('m_' + k) + ' ' + fmt(c.m[k]))).filter(Boolean).join(' · ');
+      return h('div', { class: 'routine', style: 'flex-direction:column;align-items:stretch' },
+        h('div', { class: 'row spread' }, h('strong', { text: dateFmt.format(parseDate(c.date)) }),
+          h('button', { class: 'btn sm danger' + (del ? ' armed' : ''), text: del ? t('confirmDel') : t('del'), onclick: async () => {
+            if (!del) { armed = 'ck:' + c.id; render(); return; }
+            armed = null;
+            try { await store.remove('checkins', c.id); toast(t('ckDeleted')); } catch (e) { toast(t('ckFail', errText(e)), true); }
+            render();
+          } })),
+        txt ? h('div', { class: 'muted', text: txt }) : null,
+        (c.photos || []).length ? h('div', { class: 'row' }, c.photos.map(p =>
+          h('img', { src: p, style: 'width:56px;height:74px;object-fit:cover;border-radius:6px', onclick: () => openPhoto(p) }))) : null);
+    })));
+  return cards;
+}
 function render() {
   document.querySelectorAll('nav.tabs button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === tab)));
   app.textContent = ''; summaryEl = null;
@@ -1132,6 +1243,7 @@ function valid(kind, d) {
   if (kind === 'sessions') return typeof d.date === 'string' && Array.isArray(d.exercises);
   if (kind === 'routines') return typeof d.name === 'string' && Array.isArray(d.exercises);
   if (kind === 'settings') return typeof d.id === 'string';
+  if (kind === 'checkins') return typeof d.date === 'string';
   return typeof d.date === 'string' && typeof d.w === 'number';
 }
 function onData(kind, list) {
@@ -1151,7 +1263,7 @@ function onData(kind, list) {
 function useLocal(key) {
   storeLocal = true;
   store = {
-    save: async (kind, d) => { const all = (lsGet(LS[kind]) || []).filter(x => x.id !== d.id); all.push(d); lsSet(LS[kind], all); onData(kind, all); },
+    save: async (kind, d) => { const all = (lsGet(LS[kind]) || []).filter(x => x.id !== d.id); all.push(d); if (!lsSet(LS[kind], all)) throw new Error('storage full'); onData(kind, all); },
     remove: async (kind, id) => { const all = (lsGet(LS[kind]) || []).filter(x => x.id !== id); lsSet(LS[kind], all); onData(kind, all); }
   };
   setSync(key, null, key !== 'syncDevice');
