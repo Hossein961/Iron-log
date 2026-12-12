@@ -444,10 +444,10 @@ const SUGGESTED = [
 ];
 const TYPE_ORDER = ['n', 'w', 'f', 'd'];
 const LS_DRAFT = 'iron-draft';
-const LS = { sessions: 'iron-sessions', routines: 'iron-routines', body: 'iron-body', settings: 'iron-settings', checkins: 'iron-checkins };
+const LS = { sessions: 'iron-sessions', routines: 'iron-routines', body: 'iron-body', settings: 'iron-settings', checkins: 'iron-checkins' };
 
 /* ---------- State ---------- */
-const data = { sessions: [checkins:[]], routines: [checkins:[]], body: [checkins:[]], settings: [checkins:[]] };
+const data = { sessions: [], routines: [], body: [], settings: [], checkins: [] };
 const loaded = { sessions: false, routines: false, body: false, settings: false, checkins: false };
 let store = null, tab = 'log', storeLocal = false, waitedLang = false;
 let draft = normDraft(lsGet(LS_DRAFT)) || newDraft();
