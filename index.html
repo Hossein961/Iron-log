@@ -15,9 +15,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Readex+Pro:wght@500;700&display=swap">
-<style>:root, :root[data-theme="dark"], :root:not([data-theme="light"]) {
-  --bg: #facc15 !important;
-  --surface: #0b0b0b !important;
+<style>
+:root, :root[data-theme="dark"], :root:not([data-theme="light"]) {
+  --bg: #141a24 !important;
+  --surface: rgba(11, 11, 11, 0.82) !important;
   --sunken: #1a1a1a !important;
   --accent: #facc15 !important;
   --accent-ink: #000000 !important;
@@ -26,19 +27,28 @@
   --muted: #b5b5b5 !important;
   --line: #333333 !important;
 }
+
 body {
-  background-color: #141a24 !important;
-  background-image: url("Batman_Logo_HD_Wallpapers.jpeg") !important;
-  background-size: contain !important;
-  background-position: center !important;
-  background-attachment: fixed !important;
-  background-repeat: no-repeat !important;
+  background: transparent !important;
 }
-:root, :root[data-theme="dark"], :root:not([data-theme="light"]) {
-  --surface: rgba(11, 11, 11, 0.82) !important;
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-color: #141a24;
+  background-image: url("Batman_Logo_HD_Wallpapers.jpeg");
+  background-size: min(85vw, 520px) auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  pointer-events: none;
 }
+
 main .wrap > h2, main .wrap > label.field, main .wrap > .row > label.field { color: #fff !important; }
-.empty { background: rgba(11, 11, 11, 0.82); }<style>
+.empty { background: rgba(11, 11, 11, 0.82); }
+</style>
+<style>
 [hidden] { display: none !important; }
 :root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
 body { margin: 0; -webkit-tap-highlight-color: transparent; }
